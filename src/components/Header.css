@@ -1,0 +1,87 @@
+/* The header has 3 columns: logo | menu | icons.
+   "1fr auto 1fr" keeps the menu exactly in the middle. */
+.header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  height: 118px;
+  padding: 0 60px;
+  background: var(--color-white);
+}
+
+/* ---------- Logo ---------- */
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-self: start;
+  text-decoration: none; /* remove the link underline */
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+/* ---------- Menu ---------- */
+.header-nav-list {
+  display: flex;
+  gap: 33px;
+  margin: 0;
+  padding: 0;
+  list-style: none; /* remove the bullet points */
+}
+
+/* Reset the default button look so it looks like plain text */
+.header-nav-item,
+.header-icon-button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Each menu item is the anchor point for its dropdown */
+.header-nav-menu {
+  position: relative;
+}
+
+/* The dropdown opens below the menu item, lined up with its left edge */
+.header-nav-menu .dropdown {
+  top: 44px;
+  left: 0;
+}
+
+.header-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 18px;
+  color: var(--color-charcoal);
+}
+
+.header-nav-item:hover {
+  color: var(--color-primary);
+}
+
+/* ---------- Icons on the right ---------- */
+.header-actions {
+  display: flex;
+  gap: 43px;
+  justify-self: end;
+}
+
+.header-icon-button {
+  display: flex; /* removes the small gap under the image */
+}
+
+/* The account dropdown opens below the icon, lined up with its right edge */
+.header-account {
+  position: relative;
+}
+
+.header-account .dropdown {
+  top: 50px;
+  right: 0;
+}
