@@ -1,0 +1,90 @@
+/* The white box. "position: absolute" lets it float over the page;
+   Header.css decides exactly where it appears. */
+.dropdown {
+  position: absolute;
+  z-index: 10; /* keep it above the rest of the page */
+  box-sizing: border-box; /* width includes the padding */
+  padding: 33px 31px 47px;
+  background: var(--color-white);
+  border-radius: 15px;
+  box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.25);
+  text-align: left;
+  font-family: var(--font-body);
+}
+
+.dropdown-title {
+  margin: 0 0 50px;
+  font-size: 24px;
+  line-height: 18px;
+  color: var(--color-text-light);
+  white-space: nowrap; /* keep the title on one line */
+}
+
+/* The links are laid out in a grid (2 columns for the nav menus) */
+.dropdown-list {
+  display: grid;
+  row-gap: 33px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Each link: a label with a short description under it */
+.dropdown-link {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  min-height: 53px; /* keeps rows evenly spaced, like the design */
+  text-decoration: none;
+  color: var(--color-text-secondary);
+}
+
+.dropdown-link-label {
+  font-size: 18px;
+  line-height: 18px;
+}
+
+.dropdown-link-description {
+  font-size: 13px;
+  line-height: 12px;
+}
+
+.dropdown-link:hover .dropdown-link-label {
+  color: var(--color-primary);
+}
+
+/* ---------- Sizes (from the Figma frames) ---------- */
+
+/* Donate */
+.dropdown--small {
+  width: 427px;
+}
+.dropdown--small .dropdown-list {
+  grid-template-columns: 212px 1fr;
+}
+.dropdown--small .dropdown-link-description {
+  max-width: 160px;
+}
+
+/* Fundraise and About */
+.dropdown--wide {
+  width: 579px;
+}
+.dropdown--wide .dropdown-list {
+  grid-template-columns: 284px 1fr;
+}
+.dropdown--wide .dropdown-link-description {
+  max-width: 225px;
+}
+
+/* Account: one column, no title, items closer together */
+.dropdown--account {
+  width: 297px;
+  padding: 29px 31px 49px;
+}
+.dropdown--account .dropdown-list {
+  row-gap: 26px;
+}
+.dropdown--account .dropdown-link {
+  min-height: 0;
+}
