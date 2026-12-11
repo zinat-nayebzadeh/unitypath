@@ -1,0 +1,55 @@
+/* ---------- Row 1: tag + verified badge ---------- */
+.campaign-title-badges {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+/* The light green pill with the category name */
+.campaign-title-tag {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 39px;
+  padding: 0 19px 0 20px;
+  border-radius: 8px;
+  background: var(--color-primary-light);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 22px;
+  color: var(--color-primary-hover); /* dark green, #005B4A */
+}
+
+.campaign-title-verified {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 22px;
+  color: var(--color-progress); /* bright green, #3CB371 */
+}
+
+/* ---------- Campaign name ---------- */
+.campaign-title-heading {
+  margin: 23px 0 0; /* only space above; remove the browser's default margins */
+  font-family: var(--font-heading);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 48px;
+  color: var(--color-charcoal);
+}
+
+/* ---------- "By Organizer • July 28 2025" ---------- */
+.campaign-title-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 23px 0 0;
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--color-text-secondary);
+}

@@ -1,0 +1,37 @@
+/* The grey box: icon | text | "Learn more" link, all in one row */
+.verified-banner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-sizing: border-box; /* height includes the padding */
+  height: 100px;
+  padding: 0 29px;
+  border-radius: 25px;
+  background: var(--color-card);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.verified-banner-text {
+  max-width: 386px; /* wraps onto 2 lines, like the design */
+  margin: 0;
+  color: var(--color-text-secondary);
+}
+
+.verified-banner-link {
+  display: flex;
+  align-items: center;
+  margin-left: auto; /* pushes the link to the right edge */
+  text-decoration: none;
+  color: var(--color-charcoal);
+}
+
+/* The arrow icon points left, so we turn it around (like in Figma) */
+.verified-banner-link img {
+  transform: rotate(180deg);
+}
+
+.verified-banner-link:hover {
+  color: var(--color-primary);
+}

@@ -7,7 +7,6 @@ import chevronDown from '../assets/chevron-down.svg'
 import userIcon from '../assets/user.svg'
 import searchIcon from '../assets/search.svg'
 import './Header.css'
-// test comment
 function Header() {
   // Which dropdown is open: 'Donate', 'Fundraise', 'About', 'Account' or null (none)
   const [openMenu, setOpenMenu] = useState(null)
