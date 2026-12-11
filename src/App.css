@@ -1,1 +1,12 @@
-/* Page-level styles for App go here. */
+/* The page area under the header (same side margins as the header logo) */
+.campaign-page {
+  padding: 53px 62px 0;
+}
+
+/* The left column: title, verified banner (and later the photo and story) */
+.campaign-content {
+  display: flex;
+  flex-direction: column;
+  gap: 36px; /* space between the sections */
+  max-width: 753px;
+}
